@@ -114,38 +114,38 @@ const neil = {
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-9%20hrs%205%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-9%20hrs%2015%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 608.7 kB Used in GitHub's Storage 
+> 📦 608.8 kB Used in GitHub's Storage 
  > 
-> 🏆 249 Contributions in the Year 2026
+> 🏆 271 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 18 Public Repositories 
+> 📜 19 Public Repositories 
  > 
 > 🔑 5 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                36 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 % 
-🌆 Daytime                247 commits         █████████████░░░░░░░░░░░░   53.35 % 
-🌃 Evening                136 commits         ███████░░░░░░░░░░░░░░░░░░   29.37 % 
-🌙 Night                  44 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.50 % 
+🌞 Morning                39 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
+🌆 Daytime                262 commits         ██████████████░░░░░░░░░░░   54.13 % 
+🌃 Evening                139 commits         ███████░░░░░░░░░░░░░░░░░░   28.72 % 
+🌙 Night                  44 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   62 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.39 % 
-Tuesday                  73 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
-Wednesday                67 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.47 % 
-Thursday                 111 commits         ██████░░░░░░░░░░░░░░░░░░░   23.97 % 
-Friday                   43 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.29 % 
-Saturday                 81 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.49 % 
-Sunday                   26 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+Monday                   83 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.15 % 
+Tuesday                  73 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
+Wednesday                67 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
+Thursday                 111 commits         ██████░░░░░░░░░░░░░░░░░░░   22.93 % 
+Friday                   43 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
+Saturday                 81 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
+Sunday                   26 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
 ```
 
 
@@ -171,15 +171,15 @@ Windows                  1 hr 1 min          ███████████�
 **I Mostly Code in JavaScript** 
 
 ```text
-JavaScript               11 repos            ██████████░░░░░░░░░░░░░░░   39.29 % 
-Python                   3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
-PHP                      3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
-HTML                     2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
-Dart                     2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+JavaScript               11 repos            █████████░░░░░░░░░░░░░░░░   37.93 % 
+PHP                      4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
+Python                   3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.34 % 
+HTML                     2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
+Dart                     2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
 ```
 
 
 
 
- Last Updated on 13/12/2026 20:47:37 UTC
+ Last Updated on 14/12/2026 12:00:41 UTC
 <!--END_SECTION:waka-->
