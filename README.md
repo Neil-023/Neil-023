@@ -114,7 +114,7 @@ const neil = {
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-15%20hrs%2036%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-16%20hrs%202%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -155,17 +155,17 @@ Sunday                   26 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-Markdown                 2 hrs 55 mins       █████████░░░░░░░░░░░░░░░░   37.15 % 
-PHP                      2 hrs 14 mins       ███████░░░░░░░░░░░░░░░░░░   28.35 % 
-JavaScript               38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 % 
-Other                    36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
-YAML                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
+Markdown                 2 hrs 55 mins       █████████░░░░░░░░░░░░░░░░   35.02 % 
+PHP                      2 hrs 40 mins       ████████░░░░░░░░░░░░░░░░░   31.87 % 
+Other                    39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
+JavaScript               38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
+YAML                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.22 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 53 mins       █████████████████████████   100.00 % 
+VS Code                  8 hrs 22 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  7 hrs 53 mins       █████████████████████████   100.00 % 
+Windows                  8 hrs 22 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -181,5 +181,5 @@ Dart                     2 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 16:38:22 UTC
+ Last Updated on 16/12/2026 23:44:05 UTC
 <!--END_SECTION:waka-->
