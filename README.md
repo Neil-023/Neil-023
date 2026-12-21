@@ -155,17 +155,16 @@ Sunday                   26 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Singapore
 
 💬 Programming Languages: 
-PHP                      3 hrs 59 mins       ██████████░░░░░░░░░░░░░░░   41.72 % 
-Markdown                 2 hrs 59 mins       ████████░░░░░░░░░░░░░░░░░   31.24 % 
-Other                    1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
-YAML                     17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.11 % 
-TypeScript               15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
+PHP                      1 hr 45 mins        ████████████████░░░░░░░░░   62.01 % 
+Other                    55 mins             ████████░░░░░░░░░░░░░░░░░   32.80 % 
+Docker                   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
+Markdown                 3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
 
 🔥 Editors: 
-VS Code                  9 hrs 34 mins       █████████████████████████   100.00 % 
+VS Code                  2 hrs 50 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  9 hrs 34 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 50 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -181,5 +180,5 @@ Dart                     2 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 21/12/2026 14:00:41 UTC
+ Last Updated on 21/12/2026 23:59:37 UTC
 <!--END_SECTION:waka-->
